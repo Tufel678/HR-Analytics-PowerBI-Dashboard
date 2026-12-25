@@ -35,4 +35,4 @@ Identify employee attrition patterns and workforce risk segments to support rete
 ```
 
 ## Dashboard Preview
-![Power BI HR Analytics Dashboard](03_PowerBI_Dashboard/powerbi.png)
+![Power BI HR Analytics Dashboard](04_Documentation/powerbi.png)
